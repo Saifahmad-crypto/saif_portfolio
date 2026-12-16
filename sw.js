@@ -1,14 +1,17 @@
-const CACHE_NAME = 'saif-portfolio-v1';
+const CACHE_NAME = 'saif-portfolio-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
   './styles.min.css?v=6.3',
-  './script.min.js?v=5.4',
+  './script.js?v=5.5',
   './favicon.svg',
   './saif-closeup.webp',
   './spandr-preview.webp',
   './voxtrace-preview.webp',
-  './pyverse-preview.webp'
+  './pyverse-preview.webp',
+  './pdffit-preview.jpg',
+  './neetora-preview.jpg',
+  './tarteeb-preview.png'
 ];
 
 self.addEventListener('install', (event) => {
