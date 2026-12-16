@@ -34,6 +34,9 @@ An interactive **10-slide torn-paper portfolio deck** built from scratch with ze
 | **sudo spandr** | AI Email Threat Detection & Forensics (College Hackathon Pick — contributed to UI/UX research, interface planning & design) | [sudospandrsce.vercel.app](https://sudospandrsce.vercel.app/#/overview) |
 | **voxtrace** | Voice Analysis Platform Prototype (contributed to frontend UI, UX exploration & documentation) | [voxtrace.vercel.app](https://voxtrace.vercel.app/) |
 | **pyverse ai tutor** | Interactive Python Learning Platform | [pyversesaif.vercel.app](https://pyversesaif.vercel.app/) |
+| **pdffit** | 70+ Client-Side PDF & Image Tools (100% in-browser, zero uploads) | [pdffit.vercel.app](https://pdffit.vercel.app/) |
+| **neetora** | Target NEET 2027 Study & Practice Dashboard with AI Tutor | [neetora.vercel.app](https://neetora.vercel.app/) |
+| **tarteeb** | Calm, Local-First Productivity & Brain-Dump Workspace | [thetarteeb.vercel.app](https://thetarteeb.vercel.app/) |
 
 ---
 

@@ -413,6 +413,9 @@
     'sudo-spandr',
     'voxtrace',
     'pyverse',
+    'pdffit',
+    'neetora',
+    'tarteeb',
     'workflow',
     'engineering',
     'systems',
@@ -792,6 +795,30 @@
       url: 'https://pyversesaif.vercel.app/',
       desc: 'Interactive Python Learning Platform designed and integrated by Saif Ahmad — combining structured Python learning workflows, clean UX, and AI-assisted development.',
       stack: ['Python Learning', 'AI-Assisted Dev', 'Interactive UX', 'Web Integration', 'Vercel Edge']
+    },
+    pdffit: {
+      title: 'pdffit',
+      tag: '70+ CLIENT-SIDE PDF & IMAGE TOOLS',
+      url: 'https://pdffit.vercel.app/',
+      previewImg: 'pdffit-preview.jpg',
+      desc: 'Free, privacy-first PDF & image toolkit running 100% in the browser — hit exact KB limits, merge, edit, OCR, and prep exam photos & signatures with zero server uploads.',
+      stack: ['Client-Side Processing', '70+ PDF/Image Tools', 'Exam Presets', 'Bilingual UI', 'Vercel Live']
+    },
+    neetora: {
+      title: 'neetora',
+      tag: 'TARGET NEET 2027 · AI STUDY DASHBOARD',
+      url: 'https://neetora.vercel.app/',
+      previewImg: 'neetora-preview.jpg',
+      desc: 'Comprehensive NEET preparation platform with AI NEET Tutor, 80 NCERT chapters, Mock Tests, 5-Min Sprints, Mistake Bank, Study Planner, Analytics, and Backlog Manager.',
+      stack: ['EdTech Platform', 'AI NEET Tutor', 'NCERT Practice', 'Analytics & Planner', 'Vercel Live']
+    },
+    tarteeb: {
+      title: 'tarteeb',
+      tag: 'TARTEEB-E-SUKOON · LOCAL-FIRST WORKSPACE',
+      url: 'https://thetarteeb.vercel.app/',
+      previewImg: 'tarteeb-preview.png',
+      desc: 'Calm, local-first productivity & brain-dump workspace where everything stays on-device — featuring quick capture, voice input, Plan, Focus, and Review modes.',
+      stack: ['Local-First', 'Calm Productivity', 'Voice Capture', 'On-Device Storage', 'Vercel Live']
     }
   };
 
@@ -1232,6 +1259,9 @@
           appendTermLine('1. <span class="t-cmd">sudo spandr</span> — AI Email Threat Detection &amp; Forensics (sudospandrsce.vercel.app)');
           appendTermLine('2. <span class="t-cmd">voxtrace</span> — Voice Analysis Platform Prototype (voxtrace.vercel.app)');
           appendTermLine('3. <span class="t-cmd">pyverse ai tutor</span> — Interactive Python Learning Platform (pyversesaif.vercel.app)');
+          appendTermLine('4. <span class="t-cmd">pdffit</span> — 70+ Client-Side PDF &amp; Image Tools (pdffit.vercel.app)');
+          appendTermLine('5. <span class="t-cmd">neetora</span> — Target NEET 2027 Study &amp; AI Tutor (neetora.vercel.app)');
+          appendTermLine('6. <span class="t-cmd">tarteeb</span> — Calm Local-First Productivity Workspace (thetarteeb.vercel.app)');
           break;
         case 'github':
           appendTermLine('GitHub: <span class="t-accent">github.com/Saifahmad-crypto</span> (Public Repos: ' + (ghReposEl ? ghReposEl.textContent : '3+') + ')');
